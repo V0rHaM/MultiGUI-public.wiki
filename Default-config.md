@@ -1,4 +1,3 @@
-# Конфигурация
 ```yml
 Settings:
   name: '&3Example menu' #Required
