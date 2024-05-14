@@ -1,1 +1,3 @@
-Welcome to the MultiGUI-public wiki!
+# Содержимое
+- [Главная](#home)
+- [Стандартный конфиг](#default-config)
