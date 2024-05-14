@@ -1,3 +1,3 @@
-# Содержимое
-- [Главная](#home)
-- [Стандартный конфиг](#default-config)
+# Navigation
+- [Home](#home)
+- [Default config](default-config)
