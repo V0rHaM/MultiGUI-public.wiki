@@ -1,3 +1,3 @@
 # Navigation
-- [Home](#home)
+- [Home](home)
 - [Default config](default-config)
