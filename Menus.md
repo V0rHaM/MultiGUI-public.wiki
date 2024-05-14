@@ -32,16 +32,16 @@ menu-settings:
 ## Options explanation
 
 > [!NOTE]
-> You can remove any option not marked as "Required" to disable it.
+> You can **remove** any option not marked as "Required" to **disable** it.
 
 | Option | Value type | Description |
 | --- | --- | --- |
 | `name` (**Required**) | _string_ | Name that will show up when opening the menu, as a custom inventory title. Cannot be longer than 32 characters (including colors). |
 | `rows` (**Required**) | _integer_ | Number of rows in the menu. Value must be between 1 and 6 (a double chest). If higher, clients will not render the menu correctly. |
 | `commands` | _list_ | Players can open the menu by executing on of these commands.
-| `auto-refresh` | _decimal_ | How frequently placeholders in the menu must be refreshed, in seconds.Note: the {money} placeholder is automatically updated after every transaction related to Chest Commands, regardless of auto refresh. |
-| `open-actions` | list | Actions executed after the menu is opened. Supports all the click actions normally used in icons. |
-| `open-with-item:` <br>&nbsp; `material`<br>&nbsp; `left-click`<br>&nbsp; `right-click` | _string_ _boolean_ _boolean_  | Allows a specific item to open the menu when left or right clicked in the hand. A specific data value can be required by separating its value with a colon (for example wool:1).You can also specify which mouse buttons opens the menu when holding the item (at least one of the two must be enabled).|
+| `auto-refresh` | _decimal_ | How frequently placeholders in the menu must be refreshed, in seconds. <br><br>**Note**: the `{money}` placeholder is automatically updated after every transaction related to MultiGUI, regardless of auto refresh. |
+| `open-actions` | list | Actions executed after the menu is opened. Supports all the [click actions](actions) normally used in icons. |
+| `open-with-item:` <br>&nbsp; `material`<br>&nbsp; `left-click`<br>&nbsp; `right-click` | _string_ _boolean_ _boolean_  | Allows a specific item to open the menu when left or right clicked in the hand. A specific data value can be required by separating its value with a colon (for example `wool:1`).You can also specify which mouse buttons opens the menu when holding the item (at least one of the two must be enabled).|
 
 ## Menu icons
 Icons are listed after the menu settings, each one is a top-level configuration section.
