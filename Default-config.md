@@ -1,11 +1,11 @@
-# Default config plugin
+# Plugin
 ```yml
 Settings:
   language: en
   prefix: '&3[MultiGUI] '
 ```
 
-# Default config menu
+# Menu
 ```yml
 Settings:
   name: '&3Example menu' #Required
