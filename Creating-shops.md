@@ -11,7 +11,6 @@ example:
     PRICE: 100
     ACTIONS:
       - 'give: diamond, 1'
-
     NAME: 'Buy a diamond'
     MATERIAL: diamond
     POSITION-X: 1
@@ -29,7 +28,6 @@ example:
       - 'dirt, 64'
     ACTIONS:
       - 'give-money: 10'
-
     NAME: 'Sell dirt'
     MATERIAL: dirt
     POSITION-X: 1
