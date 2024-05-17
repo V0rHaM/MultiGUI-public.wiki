@@ -1,3 +1,9 @@
+<div align="center">
+
+![image (2)](https://github.com/V0rHaM/MultiGUI-public/assets/91176180/c8ba5dd3-5026-4993-b534-5ad5fb7b0fa1)
+
+</div>
+
 ## Navigation
 ### Basics
 - [Home](home)
